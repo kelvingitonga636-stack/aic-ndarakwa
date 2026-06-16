@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #005f73;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #0a9396;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: url('images/children.jpg') no-repeat center/cover;
+    height: 300px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.container {
+    padding: 20px;
+}
+
+footer {
+    background: #005f73;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* PROGRAM CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #005f73;
+}
+
+.card p {
+    font-size: 14px;
+    color: #333;
+}
+/* GLOBAL BACKGROUND IMAGE */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* OVERLAY (makes text readable) */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    min-height: 100vh;
+}
+
+/* Make content readable */
+.container, header, nav, footer {
+    background: rgba(255, 255, 255, 0.9);
+    margin: 10px;
+    border-radius: 10px;
+    padding: 15px;
+}
